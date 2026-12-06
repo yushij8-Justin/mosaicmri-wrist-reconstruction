@@ -1,0 +1,7 @@
+{
+  "source_repo": "adminmosaic/MosaicMRI",
+  "revision": "92d858422c8d2c56dc5e2b38089f3dadd5dda67f",
+  "archive": "multicoil_test/multicoil_test_wrist_hand_thumb.tar.part-00000",
+  "expected_bytes": 17904025600,
+  "expected_sha256": "93ddad20e61a55fc735210ba0652391d6fad324c3ce497456b6570f8bc047cb7"
+}
